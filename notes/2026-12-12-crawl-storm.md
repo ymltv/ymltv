@@ -54,5 +54,5 @@ Redis included, came back.
 - No challenge on agent pages for clients that identify themselves. Unknown assistants acting for a person
   must still get through; the rule targets *browsers pretending to be people*.
 
-The full defence set, with copy-ready rules, is in
-[agent-ready-website](https://github.com/tatseek-tattoo/agent-ready-website).
+The full defence set — how we later found a second bot by its forged Referer, the numbers, and copy-ready rules — is in
+[BOT-DEFENSE.md](https://github.com/tatseek-tattoo/agent-ready-website/blob/main/BOT-DEFENSE.md).
