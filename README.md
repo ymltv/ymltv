@@ -12,5 +12,6 @@ Founder of **[TatSeek](https://tatseek.com/)**: an independent catalogue of real
 **Field notes**: short write-ups of problems we hit while building TatSeek, and how we solved them.
 
 <!-- notes:start -->
+- **16 Dec 2026** · [ChatGPT doesn't call your API. It opens links it has seen.](notes/2026-12-16-chatgpt-opens-links.md)
 - **12 Dec 2026** · [A real browser walking every filter: how a crawl storm took a small site down](notes/2026-12-12-crawl-storm.md)
 <!-- notes:end -->
