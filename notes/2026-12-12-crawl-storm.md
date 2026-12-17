@@ -47,6 +47,11 @@ but without the object cache every expensive list was recomputed on every reques
 used up the account's process limit. Once the bot was blocked, the hung processes finished and everything,
 Redis included, came back.
 
+*Update, 17 December: we had the causality backwards. The same Redis failure returned on 17 December at the same
+minute, 07:52 UTC: the host restarts its shared Redis at that time, and our account loses the socket. That day the
+bots were not even more numerous than usual. See "When it isn't the bots" in
+[BOT-DEFENSE.md](https://github.com/tatseek-tattoo/agent-ready-website/blob/main/BOT-DEFENSE.md#when-it-isnt-the-bots-a-cache-that-fails-softly).*
+
 ## What we kept
 
 - The same filter in `.htaccess`, so blocked requests get a 403 before PHP even if someone reaches the server
